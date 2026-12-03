@@ -1,7 +1,5 @@
 import socket
 import subprocess
-import os
-from datetime import datetime
 
 HOST = "172.24.67.43"
 PORT = 4444
